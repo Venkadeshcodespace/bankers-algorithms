@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banker's Algorithm Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Banker's Algorithm Simulator</h1>
+        <div class="controls">
+            <label>Number of Processes:
+                <input type="number" id="numProcesses" min="1" value="3">
+            </label>
+            <label>Number of Resources:
+                <input type="number" id="numResources" min="1" value="3">
+            </label>
+            <button id="generate">Generate Matrices</button>
+        </div>
+        <div id="matrices" class="matrices"></div>
+        <div class="algorithm-selector">
+            <button id="safeAlgo" class="algo-btn active">Safety Algorithm</button>
+            <button id="requestAlgo" class="algo-btn">Resource Request</button>
+        </div>
+        <div id="requestSection" class="request-section hidden">
+            <h3>Resource Request</h3>
+            <label>Process:
+                <input type="number" id="requestProcess" min="0" value="0">
+            </label>
+            <label>Request Vector (<span id="resCount">3</span>):
+                <input type="text" id="requestVector" placeholder="e.g. 1,0,2">
+            </label>
+        </div>
+        <button id="run">Run</button>
+        <div id="result" class="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
